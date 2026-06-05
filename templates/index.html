@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UKI School — Register</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="corner-mark tl">U</div>
+<div class="corner-mark br">K</div>
+
+<div class="card">
+  <div class="badge">UKI School</div>
+  <h1>Student<br>Registration</h1>
+  <div class="divider"></div>
+  <p class="subtitle">Fill in the details below to enrol a new student.</p>
+
+  <div class="field">
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="e.g. Amal Perera">
+  </div>
+
+  <div class="field">
+    <label>Age</label>
+    <input type="number" id="age" placeholder="e.g. 14" min="1" max="120">
+  </div>
+
+  <div class="field">
+    <label>Gmail Address</label>
+    <input type="email" id="gmail" placeholder="student@gmail.com">
+  </div>
+
+  <button id="submitBtn" onclick="submitForm()">Enrol Student</button>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="/static/main.js"></script>
+</body>
+</html>
